@@ -1,0 +1,36 @@
+
+
+<!-- Panel de datos -->
+<section class="container my-5">
+  <div class="row">
+    <div class="col-12">
+      <div class="card shadow">
+        <div class="card-header bg-primary text-white">
+          <h4>Mis Datos</h4>
+        </div>
+        <div class="card-body">
+          <!-- Aquí puedes mostrar tus datos -->
+          <table class="table">
+                    <thead>
+                    <tr>
+                        <th>nombre</th>
+                        <th>precio</th>
+                        <th>categoriaID</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                        <tr *ngFor ="let p of productos">
+                            <td>{{p.nombre}}</td>
+                            <td>{{p.precio}}</td>
+                            <td>{{p.categoria.nombre}}</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
